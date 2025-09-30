@@ -1,0 +1,11 @@
+# We did not put pandas and numpy seperately in the requirements.txt because pandas_ta uses 
+# their specific versions and installing them separately may cause version conflicts
+
+pandas_ta
+matplotlib
+statsmodels
+yfinance
+datetime
+scikit-learn
+pandas_datareader
+
